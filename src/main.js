@@ -154,6 +154,9 @@ document.addEventListener("keydown", (event) => {
             prev();
             break;
     }
+    if(event.code === "Space"){
+        flip();
+    }
 });
 
 render();

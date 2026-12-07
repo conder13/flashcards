@@ -1,14 +1,14 @@
-/* Palette */
+/* colors */
 :root {
   --stormy-teal: #006d77;
   --pearl-aqua: #83c5be;
   --alice-blue: #edf6f9;
   --almond-silk: #ffddd2;
   --tangerine-dream: #e29578;
-  /* A deeper shade of Stormy Teal, used for text on the light colors
-     so it stays easy to read. */
   --ink: #00363b;
 }
+
+
 
 * {
   margin: 0;
@@ -27,9 +27,8 @@ body {
   justify-content: center;
   align-items: center;
   gap: 24px;
-  font-family: system-ui;
   background-color: var(--stormy-teal);
-  overflow-x: hidden; /* no scrollbar while a card is sliding off-screen */
+  overflow-x: hidden; 
 }
 
 #flashcard {
@@ -38,10 +37,9 @@ body {
   max-width: 95vw;
   height: 400px;
   cursor: pointer;
-  perspective: 1500px; /* gives the flip real depth instead of squashing flat */
+  perspective: 1500px; 
 }
 
-/* Rotates both faces together as one card */
 #card-inner {
   position: absolute;
   inset: 0;
@@ -69,13 +67,17 @@ body {
   box-shadow: 0 12px 30px rgba(0, 54, 59, 0.35);
 }
 
-/* Front and back get different colors so you can tell which side you're on */
 #front {
+  font-family: "Cormorant Garamond", serif;
+  font-weight: 700;
   background: var(--alice-blue);
   border-bottom: 8px solid var(--pearl-aqua);
+  font-size: 18px;
 }
 
 #back {
+  font-family: "Fraunces", serif;
+font-size: 16px;
   background: var(--almond-silk);
   border-bottom: 8px solid var(--tangerine-dream);
   transform: rotateY(180deg);
@@ -83,18 +85,16 @@ body {
 
 #front-text,
 #back-text {
-  font-size: 32px;
   padding: 10px;
+  
 }
 
-/* Row above the card */
 #topbar {
   display: flex;
   align-items: center;
   gap: 16px;
 }
 
-/* Term / Definition toggle */
 .toggle {
   display: flex;
   background: var(--pearl-aqua);
@@ -124,7 +124,6 @@ body {
   font-weight: 600;
 }
 
-/* Buttons */
 .btn {
   font-family: inherit;
   font-size: 18px;
