@@ -1,0 +1,148 @@
+const unit1 = {
+    "Great League of Peace": "Iroquois (Haudenosaunee) confederacy of five nations in the Northeast, founded before European contact by Deganawida and Hiawatha. A shared council kept peace among members.",
+    "Tenochtitlan": "Aztec capital built on an island in Lake Texcoco (1325). Hernán Cortés conquered it in 1521, and Mexico City was built on its ruins.",
+    "Columbian Exchange": "Transfer of crops, animals, diseases, and people between the Old and New Worlds after 1492. Smallpox devastated Native populations, while horses and crops like potatoes and corn spread widely.",
+    "Hacienda": "Large Spanish landed estate in New Spain, worked by Native and mestizo laborers under coerced labor systems.",
+    "Ninety-Five Theses": "1517 document by Martin Luther attacking Catholic practices like selling indulgences. It sparked the Protestant Reformation.",
+    "Bartolomé de Las Casas": "Spanish priest who condemned the brutal treatment of Natives under the encomienda system. His Brief Account of the Destruction of the Indies (1542) pushed for reform.",
+    "Black Legend": "Idea, spread by Spain's Protestant rivals, that Spain was uniquely cruel in colonizing the Americas. It drew partly on Las Casas's writings.",
+    "Pueblo Revolt": "1680 uprising led by Popé in which the Pueblo peoples drove the Spanish out of New Mexico over forced labor and suppression of their religion.",
+    "Repartimiento System": "Spanish labor system forcing Natives to work for set periods on Spanish farms, mines, and projects. It replaced the encomienda system."
+};
+
+const unit2 = {
+    "Anglican Church": "Church of England, created by Henry VIII in 1534 after he broke from Rome. Puritans wanted to purify it of Catholic practices.",
+    "Virginia Company": "Joint-stock company chartered in 1606 that founded Jamestown (1607) to make a profit from the New World.",
+    "Enclosure Movement": "England's fencing off of common farmland for sheep grazing (1500s–1600s). It displaced peasants, many of whom became colonists.",
+    "Headright System": "Virginia policy (1618) granting 50 acres to anyone who paid for a settler's passage. It fueled the growth of indentured servitude.",
+    "House of Burgesses": "Virginia's elected assembly, created in 1619. It was the first representative legislature in English America.",
+    "Puritans": "English Protestants who wanted to purify the Anglican Church. They founded Massachusetts Bay (1630) under John Winthrop and sought a godly 'city upon a hill.'",
+    "King Philip's War": "1675–76 conflict in which Metacom (King Philip) of the Wampanoag led a Native alliance against New England colonists. The colonists won, and Native power in the region collapsed.",
+    "Mercantilism": "Economic theory that colonies exist to enrich the mother country. Navigation Acts (1650s–1660s) forced colonial trade to flow through England.",
+    "Bacon's Rebellion": "1676 uprising led by Nathaniel Bacon against Virginia governor William Berkeley over Native policy and elite control. It pushed planters toward enslaved African labor.",
+    "English Bill of Rights": "1689 law after the Glorious Revolution that limited the monarch and strengthened Parliament. It protected rights that colonists later claimed.",
+    "Middle Passage": "Brutal Atlantic voyage that carried enslaved Africans to the Americas as part of the triangular trade. Millions died.",
+    "Stono Rebellion": "1739 uprising of enslaved people in South Carolina who tried to reach Spanish Florida. It led to harsher slave codes.",
+    "Salutary Neglect": "British policy (c. 1607–1763) of loosely enforcing colonial trade laws. It let colonial self-government grow.",
+    "Great Awakening": "1730s–40s religious revival led by Jonathan Edwards and George Whitefield. It stressed personal faith and challenged established church authority.",
+    "French and Indian War": "1754–63 war between Britain and France (with Native allies on both sides) in North America. Britain won, but its war debt led to new colonial taxes.",
+    "Pontiac's War": "1763 Native uprising led by Ottawa leader Pontiac against British forts in the Great Lakes and Ohio Valley after the French defeat.",
+    "Proclamation Line of 1763": "British ban on colonial settlement west of the Appalachians to avoid conflict with Natives. Colonists resented it."
+};
+
+const unit3 = {
+    "Stamp Act": "1765 British tax on printed materials. It prompted 'no taxation without representation' protests and the Sons of Liberty, and was repealed in 1766.",
+    "Virtual Representation": "British argument that Parliament represented all subjects, including colonists who could not vote for its members. Colonists rejected it.",
+    "Intolerable Acts": "1774 laws (Coercive Acts) punishing Massachusetts for the Boston Tea Party by closing Boston's port and limiting self-government. They led to the First Continental Congress.",
+    "Boston Massacre": "1770 incident in which British soldiers killed five colonists, including Crispus Attucks. Patriots like Paul Revere used it as propaganda.",
+    "Treaty of Paris": "1783 treaty ending the Revolutionary War. Britain recognized American independence and ceded land east of the Mississippi. (A 1763 Treaty of Paris ended the French and Indian War.)",
+    "Lord Dunmore's Proclamation": "1775 offer by Virginia's royal governor of freedom to enslaved people who fled and fought for the British. Thousands escaped.",
+    "Common Sense": "January 1776 pamphlet by Thomas Paine that argued for independence and a republic. It attacked monarchy and swayed public opinion.",
+    "Battle of Saratoga": "1777 American victory over British general Burgoyne in New York. It was the turning point of the war and led to the French alliance (1778).",
+    "Wealth of Nations": "1776 book by Adam Smith arguing for free markets and against mercantilism (laissez-faire).",
+    "Loyalists": "Colonists who stayed loyal to Britain during the Revolution. Many fled to Canada or Britain.",
+    "Freedom Petitions": "1770s requests by enslaved people in New England asking legislatures for freedom, using Revolutionary ideas of natural rights.",
+    "Coverture": "Legal doctrine that a married woman's legal identity merged into her husband's, so she could not own property or make contracts.",
+    "Republican Motherhood": "Post-Revolution idea that women's role was to raise virtuous citizens for the republic. It expanded girls' education.",
+    "Articles of Confederation": "First U.S. constitution (ratified 1781) creating a weak national government with no power to tax or regulate trade and one vote per state.",
+    "Ordinance of 1784": "Thomas Jefferson's plan for dividing western lands into states that would join the Union as equals. It laid groundwork for later land policy.",
+    "Northwest Ordinance of 1787": "Law organizing the Northwest Territory (Ohio region) and setting a path to statehood. It banned slavery there and encouraged public education.",
+    "Empire of Liberty": "Jefferson's vision of the U.S. expanding westward to spread republican freedom, even though slavery persisted.",
+    "Shays' Rebellion": "1786–87 uprising of Massachusetts farmers led by Daniel Shays over debts and taxes. It exposed the weakness of the Articles and spurred the Constitutional Convention.",
+    "Virginia and New Jersey Plans": "Rival 1787 proposals at the Constitutional Convention. Virginia (Madison) based representation on population, while New Jersey (Paterson) gave each state equal votes. The Great Compromise combined them.",
+    "Federalism": "System that divides power between the national government and the states.",
+    "Three-Fifths Compromise": "1787 agreement counting each enslaved person as three-fifths of a person for representation and taxation. It boosted Southern political power.",
+    "Federalist Papers": "1787–88 essays by Alexander Hamilton, James Madison, and John Jay urging ratification of the Constitution (including Federalist No. 10 and No. 51).",
+    "Bank of the U.S.": "National bank created in 1791 on Alexander Hamilton's plan. Jefferson called it unconstitutional, sparking the loose vs. strict construction debate.",
+    "Impressment": "British practice of seizing American sailors and forcing them into the Royal Navy. It was a major cause of tension leading to the War of 1812.",
+    "Federalists and Republicans": "First political parties (1790s). Federalists (Hamilton, Adams) favored a strong central government and commerce, while Democratic-Republicans (Jefferson, Madison) favored states' rights and farmers.",
+    "Whiskey Rebellion": "1794 protest by western Pennsylvania farmers against a whiskey tax. Washington sent troops, showing the federal government's authority.",
+    "XYZ Affair": "1797–98 scandal in which French agents demanded bribes from American diplomats. It led to anti-French feeling and the Quasi-War under John Adams.",
+    "Alien and Sedition Acts": "1798 Federalist laws that lengthened the path to citizenship, allowed deportation of foreigners, and criminalized criticism of the government. They targeted Republicans.",
+    "Virginia and Kentucky Resolutions": "1798–99 statements by Madison and Jefferson arguing states could nullify unconstitutional federal laws, a response to the Alien and Sedition Acts.",
+    "Louisiana Purchase": "1803 purchase of French-held Louisiana for $15 million under Jefferson. It doubled U.S. territory and raised constitutional questions.",
+    "Embargo Act": "1807 law by Jefferson banning American exports to pressure Britain and France. It hurt the U.S. economy and was repealed in 1809.",
+    "Tecumseh and Tenskwatawa": "Shawnee brothers who built a pan-Indian alliance against U.S. expansion in the early 1800s. William Henry Harrison defeated them at Tippecanoe (1811), and Tecumseh died in 1813.",
+    "War of 1812": "War between the U.S. and Britain over impressment, trade restrictions, and British support for Natives. It ended in a draw (Treaty of Ghent, 1814) but boosted American nationalism.",
+    "Battle of New Orleans": "January 1815 victory by Andrew Jackson over the British, fought after the peace treaty was signed. It made Jackson a national hero."
+};
+
+const unit4 = {
+    "Steamboats": "Boats powered by steam, popularized by Robert Fulton's Clermont (1807). They allowed upstream travel and boosted western trade and the Market Revolution.",
+    "Erie Canal": "1825 canal linking the Hudson River to the Great Lakes. It made New York a commercial hub and spurred Midwest settlement.",
+    "Cotton Kingdom": "Deep South economy built on cotton after Eli Whitney's cotton gin (1793). It expanded slavery westward.",
+    "Nativism": "Hostility toward immigrants, especially Irish and German Catholics, in the 1830s–50s.",
+    "Second Great Awakening": "Early 1800s religious revival led by Charles Finney that stressed individual salvation. It inspired reform movements like abolition and temperance.",
+    "Manifest Destiny": "1840s belief that the U.S. was destined to expand across the continent. The phrase was coined by John O'Sullivan (1845).",
+    "Church of Jesus Christ of Latter-day Saints": "Church founded by Joseph Smith in 1830. After persecution, Brigham Young led Mormons to Utah in 1847.",
+    "Cult of Domesticity": "Antebellum ideal that women belonged in the home as moral guardians of the family ('separate spheres').",
+    "American System": "Henry Clay's economic plan for a protective tariff, a national bank, and internal improvements (roads and canals) to unify the nation.",
+    "Era of Good Feelings": "Period (1817–1825) of national unity and one-party dominance under James Monroe.",
+    "Missouri Compromise": "1820 deal admitting Missouri as a slave state and Maine as a free state, and banning slavery north of the 36°30' line in the rest of the Louisiana Territory.",
+    "Monroe Doctrine": "1823 declaration warning Europe against new colonization in the Americas, while the U.S. stayed out of European affairs. John Quincy Adams helped shape it.",
+    "Spoils System": "Andrew Jackson's practice of rewarding political supporters with government jobs (1829).",
+    "Nullification Crisis": "1832–33 standoff in which South Carolina, led by John C. Calhoun, declared federal tariffs void. Andrew Jackson opposed it, and a compromise tariff ended it.",
+    "Force Act": "1833 law authorizing Andrew Jackson to use military force to enforce federal tariffs in South Carolina.",
+    "Indian Removal Act": "1830 law authorizing the relocation of Native Americans west of the Mississippi. It led to the Trail of Tears (1838).",
+    "Bank War": "Andrew Jackson's fight against Nicholas Biddle's Second Bank of the U.S. Jackson vetoed its recharter (1832) and moved federal funds to state 'pet banks.'",
+    "Second Middle Passage": "Forced movement of about a million enslaved people from the Upper South to the Deep South after the 1808 slave trade ban. It broke up families.",
+    "Proslavery Argument": "1830s Southern defense of slavery as a 'positive good,' argued by figures like John C. Calhoun and George Fitzhugh using religion, economics, and racism.",
+    "Underground Railroad": "Network of secret routes and safe houses helping enslaved people escape north. Harriet Tubman was its most famous conductor.",
+    "Nat Turner's Rebellion": "1831 uprising in Virginia led by an enslaved preacher that killed about 55 whites. It led to harsher slave laws across the South.",
+    "Denmark Vesey's Conspiracy": "1822 plot by free Black man Denmark Vesey to lead a large slave revolt in Charleston. It was uncovered, and Vesey and others were executed."
+};
+
+const unit5 = {
+    "Utopian Communities": "1800s experimental societies seeking a perfect social order, such as New Harmony (Robert Owen), Brook Farm, and Oneida.",
+    "Temperance Movement": "Reform campaign against alcohol, led by groups like the American Temperance Society (1826). It led to laws like Maine's prohibition (1851).",
+    "American Colonization Society": "Group founded in 1817 to resettle free Black Americans in Africa (Liberia). Most Black Americans opposed it.",
+    "Moral Suasion": "William Lloyd Garrison's strategy of ending slavery by convincing Americans it was a sin. He published The Liberator (1831).",
+    "Gag Rule": "House rule (1836–44) that automatically tabled antislavery petitions. John Quincy Adams led the fight to end it.",
+    "Feminism": "Movement for women's equality. It launched at the Seneca Falls Convention (1848) with Elizabeth Cady Stanton and Lucretia Mott and the Declaration of Sentiments.",
+    "Liberty Party": "Antislavery political party (1840) led by James Birney. It split the antislavery vote in 1844, helping James K. Polk win.",
+    "Texas Revolt": "1835–36 rebellion by American settlers (Stephen Austin, Sam Houston) against Mexican rule, including the Alamo. Texas won independence and was annexed in 1845.",
+    "Mexican War": "1846–48 war between the U.S. and Mexico under President Polk. The Treaty of Guadalupe Hidalgo gave the U.S. the Mexican Cession (California and the Southwest).",
+    "Wilmot Proviso": "1846 proposal by David Wilmot to ban slavery in any land won from Mexico. It passed the House but failed in the Senate, deepening sectional conflict.",
+    "Compromise of 1850": "Package of laws (Henry Clay, Stephen Douglas) that admitted California as free, allowed popular sovereignty in Utah and New Mexico, ended the D.C. slave trade, and strengthened the Fugitive Slave Act.",
+    "Fugitive Slave Act": "1850 law requiring citizens to help capture escaped enslaved people and denying them jury trials. It angered the North.",
+    "Popular Sovereignty": "Idea that settlers in a territory should vote on whether to allow slavery. It was promoted by Lewis Cass and Stephen Douglas.",
+    "Know-Nothing Party": "1850s nativist, anti-Catholic political party (the American Party).",
+    "Bleeding Kansas": "1854–56 violence between pro- and antislavery settlers in Kansas after the Kansas-Nebraska Act, including John Brown's Pottawatomie killings.",
+    "Harpers Ferry, Virginia": "1859 raid by John Brown on a federal arsenal, meant to spark a slave uprising. He was hanged, and the raid deepened sectional division.",
+    "Fort Sumter": "South Carolina fort that Confederate forces attacked in April 1861, starting the Civil War.",
+    "Contrabands": "Enslaved people who fled to Union lines. General Benjamin Butler labeled them 'contraband of war' (1861), and Union forces refused to return them.",
+    "Battle of Antietam": "September 1862 battle in Maryland, the bloodiest single day in American history. Union forces stopped Lee's invasion, giving Lincoln the opening to issue the Emancipation Proclamation.",
+    "Radical Republicans": "Congressional faction (Thaddeus Stevens, Charles Sumner) that demanded abolition, harsh terms for the South, and Black civil rights.",
+    "Emancipation Proclamation": "January 1, 1863 order by Lincoln freeing enslaved people in Confederate-held areas. It made ending slavery a war goal and allowed Black men to join the Union army.",
+    "Homestead Act": "1862 law giving settlers 160 acres of western land after five years of farming it.",
+    "Battle of Gettysburg": "July 1863 Union victory in Pennsylvania over Lee's army and the turning point in the East. Lincoln later gave the Gettysburg Address there.",
+    "Battle of Vicksburg": "July 1863 Union victory under Ulysses S. Grant. It gave the Union control of the Mississippi River and split the Confederacy.",
+    "Sea Islands Experiment": "1862 Union program in South Carolina's Sea Islands that gave land to freed people. It foreshadowed Reconstruction, but President Johnson reversed it.",
+    "13th Amendment": "1865 amendment that abolished slavery in the United States.",
+    "Wade-Davis Bill": "1864 Radical Republican plan requiring a majority of white men in a Southern state to take a loyalty oath. Lincoln pocket-vetoed it in favor of his milder 10% Plan.",
+    "Freedmen's Bureau": "1865 federal agency that gave food, schools, and help with labor contracts to formerly enslaved people.",
+    "Sharecropping": "Farming system in which freedpeople worked a landowner's land for a share of the crop. It often trapped them in cycles of debt.",
+    "14th Amendment": "1868 amendment granting citizenship to all born in the U.S. and guaranteeing equal protection and due process. It overturned Dred Scott.",
+    "Reconstruction Act": "1867 law dividing the South into five military districts. It required states to ratify the 14th Amendment and let Black men vote.",
+    "Tenure of Office Act": "1867 law barring the president from firing officials without Senate approval. Andrew Johnson's violation led to his impeachment (1868), and he was acquitted by one vote.",
+    "15th Amendment": "1870 amendment barring the denial of voting rights based on race.",
+    "Carpetbaggers": "Northerners who moved South during Reconstruction, a term used by their critics.",
+    "Scalawags": "Southern whites who supported Republican Reconstruction governments.",
+    "Redeemers": "Southern Democrats who regained control of state governments, ended Reconstruction, and restored white supremacy.",
+    "Bargain of 1877": "Informal deal after the disputed 1876 election. Rutherford B. Hayes became president in exchange for withdrawing federal troops from the South, ending Reconstruction."
+};
+
+const unit6 = {
+    "Populists": "Farmers' People's Party (1892) whose Omaha Platform called for free silver, a graduated income tax, and government ownership of railroads. It backed William Jennings Bryan in 1896.",
+    "New Immigrants": "Immigrants from Southern and Eastern Europe (Italians, Poles, Eastern European Jews) who arrived from the 1880s to the 1920s. They faced nativist backlash.",
+    "The Gilded Age": "Era (1870s–1890s) of rapid industrial growth that hid corruption and deep inequality. The name comes from a Mark Twain and Charles Dudley Warner novel (1873).",
+    "Social Darwinism": "Application of 'survival of the fittest' to society, promoted by Herbert Spencer and William Graham Sumner. It was used to justify inequality and limited government.",
+    "Battle of the Little Bighorn": "1876 battle in Montana where Lakota and Cheyenne warriors (Sitting Bull, Crazy Horse) destroyed Custer's 7th Cavalry. It was the last major Native victory.",
+    "Wounded Knee Massacre": "December 1890 killing of about 250 Lakota by U.S. troops in South Dakota. It effectively ended the Indian Wars.",
+    "The Dawes Act": "1887 law that broke up tribal lands into individual allotments (160 acres) to force assimilation. Natives lost millions of acres."
+};
+
+// Optional: combine everything
+const allUnits = [unit1, unit2, unit3, unit4, unit5, unit6];
+
+export default allUnits;  

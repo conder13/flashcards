@@ -1,8 +1,167 @@
-html {
-  color-scheme: light dark;
+/* Palette */
+:root {
+  --stormy-teal: #006d77;
+  --pearl-aqua: #83c5be;
+  --alice-blue: #edf6f9;
+  --almond-silk: #ffddd2;
+  --tangerine-dream: #e29578;
+  /* A deeper shade of Stormy Teal, used for text on the light colors
+     so it stays easy to read. */
+  --ink: #00363b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
   font-family: system-ui;
+  background-color: var(--stormy-teal);
+  overflow-x: hidden; /* no scrollbar while a card is sliding off-screen */
+}
+
+#flashcard {
+  position: relative;
+  width: 700px;
+  max-width: 95vw;
+  height: 400px;
+  cursor: pointer;
+  perspective: 1500px; /* gives the flip real depth instead of squashing flat */
+}
+
+/* Rotates both faces together as one card */
+#card-inner {
+  position: absolute;
+  inset: 0;
+  transform-style: preserve-3d;
+  transition: transform 0.6s cubic-bezier(0.45, 0, 0.2, 1);
+}
+
+#card-inner.flipped {
+  transform: rotateY(180deg);
+}
+
+.face {
+  position: absolute;
+  inset: 0;
+  font-size: 24px;
+  -webkit-backface-visibility: hidden; /* Safari */
+  backface-visibility: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: var(--ink);
+  border-radius: 25px;
+  box-shadow: 0 12px 30px rgba(0, 54, 59, 0.35);
+}
+
+/* Front and back get different colors so you can tell which side you're on */
+#front {
+  background: var(--alice-blue);
+  border-bottom: 8px solid var(--pearl-aqua);
+}
+
+#back {
+  background: var(--almond-silk);
+  border-bottom: 8px solid var(--tangerine-dream);
+  transform: rotateY(180deg);
+}
+
+#front-text,
+#back-text {
+  font-size: 32px;
+  padding: 10px;
+}
+
+/* Row above the card */
+#topbar {
   display: flex;
   align-items: center;
-  justify-content: center;
-  height: 100%;
+  gap: 16px;
+}
+
+/* Term / Definition toggle */
+.toggle {
+  display: flex;
+  background: var(--pearl-aqua);
+  border-radius: 12px;
+  padding: 4px;
+}
+
+.toggle-option {
+  font-family: inherit;
+  font-size: 16px;
+  color: var(--ink);
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  padding: 6px 16px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+}
+
+.toggle-option:hover:not(.active) {
+  background: var(--alice-blue);
+}
+
+.toggle-option.active {
+  background: var(--tangerine-dream);
+  color: var(--ink);
+  font-weight: 600;
+}
+
+/* Buttons */
+.btn {
+  font-family: inherit;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--ink);
+  background: var(--pearl-aqua);
+  border: none;
+  border-radius: 12px;
+  padding: 10px 24px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn:hover:not(:disabled) {
+  background: var(--tangerine-dream);
+}
+
+.btn:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+
+#controls {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
+.arrow {
+  font-size: 24px;
+  padding: 6px 18px;
+}
+
+#counter {
+  color: var(--alice-blue);
+  font-size: 20px;
+  min-width: 90px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
 }

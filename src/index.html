@@ -1,13 +1,41 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Parcel Vanilla App</title>
-    <link rel="stylesheet" href="style.css">
-  </head>
-  <body>
-    <h1>Parcel Vanilla App</h1>
-    <p>Edit <code>src/index.html</code> to get started!</p>
-  </body>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>APUSH Semester 1 Vocab</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="topbar">
+
+  <div id="side-toggle" class="toggle" role="radiogroup" aria-label="Show first">
+    <button class="toggle-option active" data-side="term" role="radio" aria-checked="true">Term</button>
+    <button class="toggle-option" data-side="definition" role="radio" aria-checked="false">Definition</button>
+  </div>
+  <button id="shuffle" class="btn">Shuffle</button>
+
+</div>
+
+<div id="flashcard">
+  <div id="card-inner">
+    <div class="face" id="front">
+      <h1 id="front-text"></h1>
+    </div>
+
+    <div class="face" id="back">
+      <h1 id="back-text"></h1>
+    </div>
+  </div>
+</div>
+
+<div id="controls">
+  <button id="prev" class="btn arrow" aria-label="Previous card">&larr;</button>
+  <span id="counter">1 / 1</span>
+  <button id="next" class="btn arrow" aria-label="Next card">&rarr;</button>
+</div>
+
+<script src="main.js" type="module"></script>
+</body>
 </html>
